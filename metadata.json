@@ -1,0 +1,6 @@
+{
+  "name": "burgh",
+  "description": "A premium artisan burger experience. Order online, explore our craft menu, and discover burger perfection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
